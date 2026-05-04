@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Espace Z – Médias</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html" class="logo-link"><h1>DEE z <span>⎯ Espace Z</span></h1></a>
+            </div>
+            <div class="menu-icon" id="menuToggle"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="essentiels.html">Essentiels</a></li>
+                <li><a href="instants.html">Instants</a></li>
+                <li><a href="medias.html" class="active">Médias</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+    <main>
+        <section class="media-page fade-up">
+            <div class="media-grid">
+                <!-- VIDÉO 1 (remplacer ID dans src) -->
+                <div class="media-item video-item">
+                    <iframe src="https://www.youtube.com/embed/VIDEO_ID_1" title="Vidéo motivation 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    <div class="media-caption">Titre de la vidéo 1</div>
+                </div>
+                <!-- VIDÉO 2 -->
+                <div class="media-item video-item">
+                    <iframe src="https://www.youtube.com/embed/VIDEO_ID_2" title="Vidéo motivation 2" frameborder="0" allowfullscreen></iframe>
+                    <div class="media-caption">Titre de la vidéo 2</div>
+                </div>
+                <!-- VIDÉO 3 -->
+                <div class="media-item video-item">
+                    <iframe src="https://www.youtube.com/embed/VIDEO_ID_3" title="Vidéo respiration" frameborder="0" allowfullscreen></iframe>
+                    <div class="media-caption">Titre de la vidéo 3</div>
+                </div>
+                <!-- VIDÉO 4 -->
+                <div class="media-item video-item">
+                    <iframe src="https://www.youtube.com/embed/VIDEO_ID_4" title="Vidéo méditation" frameborder="0" allowfullscreen></iframe>
+                    <div class="media-caption">Titre de la vidéo 4</div>
+                </div>
+                <!-- PHOTO 1 (remplacer le nom du fichier) -->
+                <div class="media-item">
+                    <img src="images/photo1.jpg" alt="Description photo 1">
+                    <div class="media-caption">Titre photo 1</div>
+                </div>
+                <!-- PHOTO 2 -->
+                <div class="media-item">
+                    <img src="images/photo2.jpg" alt="Description photo 2">
+                    <div class="media-caption">Titre photo 2</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-substack"></i></a>
+            </div>
+            <div class="copyright">© 2026 Espace Z — Respire, inspire, crée.</div>
+            <div><a href="#" style="color:var(--gold);">↑ Retour haut</a></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

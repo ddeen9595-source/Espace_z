@@ -1,0 +1,29 @@
+<main>
+   <article class="article-card">
+        <img src="images/echec-thumb.jpg" alt="Échec et résilience">
+        <div class="article-content">
+            <span class="article-category">Résilience</span>
+            <h3>L’échec, ce n’est pas tomber, c’est refuser de se relever</h3>
+            <p>Tomber est humain. Rester au sol, un choix. Découvre comment transformer chaque chute en tremplin.</p>
+            <a href="Article1.html" class="read-more">Lire l’article →</a>
+        </div>
+    </article>
+    <article class="article-card">
+        <img src="images/souffrance-thumb.jpg" alt="Discipline mentale">
+        <div class="article-content">
+            <span class="article-category">Esprit</span>
+            <h3>Toute souffrance est engendrée par un esprit indiscipliné</h3>
+            <p>Apprends à discipliner ton mental pour transformer les chaînes en ailes. Une réflexion profonde.</p>
+            <a href="Article2.html" class="read-more">Lire l’article →</a>
+        </div>
+    </article>
+    <article class="article-card">
+        <img src="images/discipline-thumb.jpg" alt="Discipline et destin">
+        <div class="article-content">
+            <span class="article-category">Destin</span>
+            <h3>C’est la discipline, et non le désir, qui détermine votre destin</h3>
+            <p>Le désir crée l’élan, mais la discipline construit le chemin. Une vérité à méditer.</p>
+            <a href="Article3.html" class="read-more">Lire l’article →</a>
+        </div>
+    </article>
+</div>
